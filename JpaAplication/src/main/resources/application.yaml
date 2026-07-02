@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: JpaApplication
+  datasource:
+      url: jdbc:postgresql://localhost:5433/personAndAddress
+      username: postgres
+      password: root
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8088

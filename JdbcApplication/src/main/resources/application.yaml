@@ -1,0 +1,18 @@
+server:
+  port: 8088
+
+spring:
+  application:
+    name: JdbcApplication
+  datasource:
+    url: jdbc:postgresql://localhost:5433/personAndAddress
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+  data:
+    dialect: org.postgresql.Driver
+
+logging:
+  level:
+    org.springframework.data.jdbc.core: DEBUG
+    org.springframework.jdbc.core: DEBUG
